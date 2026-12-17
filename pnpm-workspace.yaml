@@ -1,0 +1,8 @@
+minimumReleaseAgeExclude:
+  - expo
+  - "expo-*"
+  - "@expo/*"
+  - "@noxcturnal/*"
+  - "babel-preset-expo"
+  - "noxcturnal"
+  - react-native-worklets@0.13.3
