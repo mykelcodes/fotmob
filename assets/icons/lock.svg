@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24.01" height="24.01" viewBox="0 0 24.01 24.01" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Vertical container">
+<rect id="Slider" x="5.00208" y="10.0042" width="14.0058" height="11.0046" rx="3" fill="#12060D"/>
+<path id="Path" d="M8.00333 10.0042V7.00292V7.00292C8.00333 4.79286 9.79494 3.00125 12.005 3.00125V3.00125C14.2151 3.00125 16.0067 4.79286 16.0067 7.00292V7.00292V10.0042" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#12060D"/>
+<path id="Path_2" d="M9.03909 14.9709C9.0534 14.9852 9.05768 15.0067 9.04994 15.0254C9.0422 15.0441 9.02396 15.0562 9.00372 15.0562C8.98349 15.0562 8.96525 15.0441 8.95751 15.0254C8.94977 15.0067 8.95405 14.9852 8.96835 14.9709V14.9709C8.98788 14.9514 9.01952 14.9514 9.03904 14.9709" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#F1F1F1"/>
+<path id="Path_3" d="M12.0403 14.9709C12.0547 14.9852 12.0589 15.0067 12.0512 15.0254C12.0434 15.0441 12.0252 15.0562 12.005 15.0562C11.9847 15.0562 11.9665 15.0441 11.9588 15.0254C11.951 15.0067 11.9553 14.9852 11.9696 14.9709V14.9709C11.9891 14.9514 12.0208 14.9514 12.0403 14.9709" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#F1F1F1"/>
+<path id="Path_4" d="M15.0063 17.0071H14.0058" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#F1F1F1"/>
+<g id="Text input">
+</g>
+</g>
+</svg>

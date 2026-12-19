@@ -1,2 +1,14 @@
 @import 'tailwindcss';
 @import 'uniwind';
+
+@theme {
+  --breakpoint-phone: 380px;
+  --color-ink: #12060d;
+  --color-primary: #00985f;
+  --color-surface: #f1f1f1;
+  --color-muted: #b0adaf;
+  --color-loss: #ca0000;
+  --radius-panel: 24px;
+  --radius-card: 16px;
+  --spacing-gutter: 15px;
+}
