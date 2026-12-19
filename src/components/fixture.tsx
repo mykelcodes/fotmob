@@ -16,7 +16,7 @@ export function Fixture({ index = 2, wide = false }: { index?: number; wide?: bo
         accessibilityRole="button"
         accessibilityLabel={`View ${name}`}
         onPress={() => router.push({ pathname: '/team', params: { name } })}
-        className="w-[90px] items-center gap-1 active:opacity-60"
+        className="w-22.5 items-center gap-1 active:opacity-60"
       >
         <Image source={crests[name]} contentFit="contain" className="size-10" />
         <Text
@@ -31,7 +31,7 @@ export function Fixture({ index = 2, wide = false }: { index?: number; wide?: bo
   }
   return (
     <View
-      className={`w-full flex-row items-center justify-between self-center ${wide ? 'px-6' : 'max-w-[252px]'}`}
+      className={`w-full flex-row items-center justify-between self-center ${wide ? 'px-6' : 'max-w-63'}`}
     >
       {club(home)}
       <Pressable
@@ -52,7 +52,7 @@ export function Fixture({ index = 2, wide = false }: { index?: number; wide?: bo
 
 export function MatchSummary({ index = 2 }: { index?: number }) {
   return (
-    <View className="h-[142px] justify-center gap-4 rounded-panel bg-white">
+    <View className="h-35.5 justify-center gap-4 rounded-panel bg-white">
       <Fixture index={index} />
       <Text className="text-center text-xs text-muted">January 15, 2023, 10:30 AM</Text>
     </View>

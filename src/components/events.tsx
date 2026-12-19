@@ -15,7 +15,7 @@ const events = [
 
 export function Events() {
   return (
-    <View className="gap-[33px] rounded-[20px] bg-surface py-[17px] pl-6 pr-4">
+    <View className="gap-8.25 rounded-[20px] bg-surface py-4.25 pl-6 pr-4">
       {events.map(([minute, player, points, icon, away]) => (
         <View
           key={player + minute}

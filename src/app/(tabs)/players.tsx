@@ -33,7 +33,7 @@ export default function Players() {
             className="h-12 min-w-0 flex-1 flex-row items-center gap-1 phone:gap-3 rounded-card bg-surface px-2 phone:px-4"
           >
             <Image
-              className="size-[30px]"
+              className="size-7.5"
               source={
                 club === 'Real Madrid' ? require('@/assets/clubs/madrid-large.png') : crests[club]
               }

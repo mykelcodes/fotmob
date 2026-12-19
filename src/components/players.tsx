@@ -26,7 +26,7 @@ export function ClubPicker({ pick, close }: { pick: (club: string) => void; clos
       </View>
       <ScrollView
         keyboardShouldPersistTaps="handled"
-        className="max-h-[376px] mb-7"
+        className="max-h-94 mb-7"
         contentContainerClassName="gap-2 px-gutter"
       >
         {clubs.map((club) => (
@@ -38,7 +38,7 @@ export function ClubPicker({ pick, close }: { pick: (club: string) => void; clos
             }}
             className="h-14 flex-row items-center gap-4 rounded-card bg-surface px-5 active:opacity-60"
           >
-            <Image source={crests[club]} contentFit="contain" className="size-[30px]" />
+            <Image source={crests[club]} contentFit="contain" className="size-7.5" />
             <Text className="text-base font-medium text-ink">{club}</Text>
           </Pressable>
         ))}
@@ -92,22 +92,22 @@ function PlayerCard({ player, selected }: { player: Player; selected: boolean })
         />
       </View>
       <Image
-        className="absolute left-[5px] top-2 size-10"
+        className="absolute left-1.25 top-2 size-10"
         source={require('@/assets/clubs/madrid-large.png')}
       />
-      <Text className="absolute left-2.5 top-[33%] size-[30px] rounded-full bg-white text-center text-xs font-semibold leading-[30px] text-ink">
+      <Text className="absolute left-2.5 top-[33%] size-7.5 rounded-full bg-white text-center text-xs font-semibold leading-7.5 text-ink">
         6.5
       </Text>
-      <Text className="absolute right-2.5 top-[33%] size-[30px] rounded-full bg-ink text-center text-xs font-semibold leading-[30px] text-white">
+      <Text className="absolute right-2.5 top-[33%] size-7.5 rounded-full bg-ink text-center text-xs font-semibold leading-7.5 text-white">
         42
       </Text>
       {selected && (
         <Image
           source={require('@/assets/icons/check.svg')}
-          className="absolute right-[13px] top-2.5 size-6"
+          className="absolute right-3.25 top-2.5 size-6"
         />
       )}
-      <View className="absolute inset-x-[5px] bottom-[5px] h-[22.73%] items-center justify-center rounded-full bg-white">
+      <View className="absolute inset-x-1.25 bottom-1.25 h-[22.73%] items-center justify-center rounded-full bg-white">
         <Text numberOfLines={1} adjustsFontSizeToFit className="text-sm font-semibold text-ink">
           {player.name}
         </Text>
@@ -210,7 +210,7 @@ export function SelectedPlayers({ onPress }: { onPress: () => void }) {
     <Pressable
       accessibilityRole="button"
       onPress={onPress}
-      className="h-[72px] flex-row items-center justify-between rounded-panel bg-primary px-6"
+      className="h-18 flex-row items-center justify-between rounded-panel bg-primary px-6"
     >
       <View className="gap-1">
         <Text className="text-base font-semibold text-white">Selected players</Text>

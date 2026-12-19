@@ -21,10 +21,10 @@ export default function Match() {
       showsVerticalScrollIndicator={false}
     >
       <PageHeader title="League Name" dark wideGap />
-      <View className="mb-[19px] mt-[33px] px-gutter">
+      <View className="mb-4.75 mt-8.25 px-gutter">
         <MatchSummary index={fixtures[Number(index)] ? Number(index) : 2} />
       </View>
-      <View className="flex-1 gap-[23px] rounded-t-panel bg-white px-gutter pb-safe-offset-6 pt-6">
+      <View className="flex-1 gap-5.75 rounded-t-panel bg-white px-gutter pb-safe-offset-6 pt-6">
         <Options
           plain
           items={['Top stats', 'Events', 'Lineup', 'Score']}

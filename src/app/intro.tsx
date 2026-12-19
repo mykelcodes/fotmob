@@ -75,12 +75,12 @@ export default function Intro() {
             <Image
               source={item.image}
               contentFit="cover"
-              className="absolute top-0 bottom-[-68px] w-full"
+              className="absolute top-0 -bottom-17 w-full"
             />
           </Pressable>
         ))}
       </ScrollView>
-      <View className="-mt-8 max-h-[80%] rounded-t-[32px] bg-white">
+      <View className="-mt-8 max-h-[80%] rounded-t-4xl bg-white">
         <ScrollView
           contentContainerClassName="items-center px-6 pt-8"
           contentContainerStyle={{ paddingBottom: Math.max(77, bottom + 24) }}
@@ -91,15 +91,15 @@ export default function Intro() {
             accessibilityRole="button"
             accessibilityLabel={`Slide ${index + 1} of 3, next`}
           >
-            <Image source={slide.indicator} className="h-2 w-[58px]" />
+            <Image source={slide.indicator} className="h-2 w-14.5" />
           </Pressable>
-          <Text className="mt-8 text-center text-[32px] font-medium leading-[38px] text-ink">
+          <Text className="mt-8 text-center text-[32px] font-medium leading-9.5 text-ink">
             {slide.title}
           </Text>
-          <Text className="mt-4 min-h-[54px] w-full max-w-[480px] text-center text-base leading-[18px] tracking-[-0.52px] web:text-[15.5px] text-ink/70">
+          <Text className="mt-4 min-h-13.5 w-full max-w-120 text-center text-base leading-4.5 tracking-[-0.52px] web:text-[15.5px] text-ink/70">
             {slide.description}
           </Text>
-          <View className="mt-[53px] w-full flex-row gap-4">
+          <View className="mt-13.25 w-full flex-row gap-4">
             <Button tone="light" className="flex-1" onPress={next}>
               How to play
             </Button>

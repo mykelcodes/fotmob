@@ -12,10 +12,10 @@ function AccountIcon({ type }: { type: 'location' | 'lock' | 'bell' }) {
       <Image source={require('@/assets/icons/circle.svg')} className="absolute size-14" />
       {type === 'location' ? (
         <>
-          <Image source={require('@/assets/icons/pin.svg')} className="h-[18px] w-3.5" />
+          <Image source={require('@/assets/icons/pin.svg')} className="h-4.5 w-3.5" />
           <Image
             source={require('@/assets/icons/pin-center.svg')}
-            className="absolute top-[23px] size-1.5"
+            className="absolute top-5.75 size-1.5"
           />
         </>
       ) : type === 'lock' ? (
@@ -24,7 +24,7 @@ function AccountIcon({ type }: { type: 'location' | 'lock' | 'bell' }) {
         <>
           <Image
             source={require('@/assets/icons/bell.svg')}
-            className="absolute top-[19.5px] h-3.5 w-[15px]"
+            className="absolute top-[19.5px] h-3.5 w-gutter"
           />
           <Image
             source={require('@/assets/icons/bell-bottom.svg')}
@@ -44,10 +44,10 @@ export default function Account() {
         accessibilityRole="button"
         accessibilityLabel="Edit profile"
         onPress={() => router.push('/profile-edit')}
-        className="mb-4 mt-0.5 flex-row items-center gap-4 rounded-[32px] bg-white px-6 py-4"
+        className="mb-4 mt-0.5 flex-row items-center gap-4 rounded-4xl bg-white px-6 py-4"
       >
         {session.badge && (
-          <Image source={session.badge} className="size-[70px]" contentFit="contain" />
+          <Image source={session.badge} className="size-17.5" contentFit="contain" />
         )}
         <View className="flex-1 gap-2">
           <Text className="text-2xl font-medium text-ink" numberOfLines={1}>
@@ -57,7 +57,7 @@ export default function Account() {
         </View>
         <Image source={require('@/assets/icons/edit.svg')} className="size-6" />
       </Pressable>
-      <View className="gap-6 rounded-[32px] bg-white p-6">
+      <View className="gap-6 rounded-4xl bg-white p-6">
         <Setting
           icon={<Image source={require('@/assets/icons/friends.svg')} className="size-14" />}
           title="My Friends"

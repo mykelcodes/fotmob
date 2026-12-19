@@ -78,7 +78,7 @@ export function Options({
       className={
         plain
           ? 'flex-row items-center justify-around'
-          : 'h-16 flex-row rounded-card bg-surface p-[9px]'
+          : 'h-16 flex-row rounded-card bg-surface p-2.25'
       }
     >
       {items.map((label, i) => (
@@ -127,9 +127,9 @@ export function Field({
   const [focused, setFocused] = useState(false);
   const raised = focused || !!props.value || secureTextEntry;
   return (
-    <View className="h-[60px] flex-row items-center gap-2 rounded-card bg-surface px-4">
+    <View className="h-15 flex-row items-center gap-2 rounded-card bg-surface px-4">
       <View className="flex-1">
-        {raised && <Text className="text-sm leading-[18px] text-ink/45">{label}</Text>}
+        {raised && <Text className="text-sm leading-4.5 text-ink/45">{label}</Text>}
         <TextInput
           autoComplete="off"
           {...props}
@@ -141,7 +141,7 @@ export function Field({
             secureTextEntry && !focused && !visible ? '••••••••••••••••' : raised ? '' : label
           }
           placeholderTextColor={secureTextEntry ? '#12060d' : '#12060d73'}
-          className="p-0 text-base leading-[22px] text-ink web:outline-none"
+          className="p-0 text-base leading-5.5 text-ink web:outline-none"
         />
       </View>
       {secureTextEntry ? (
@@ -236,7 +236,7 @@ export function Sheet({
           className="absolute inset-0 bg-muted/80"
         />
         <View
-          className="max-h-[90%] w-full max-w-[640px] self-center rounded-t-panel bg-white"
+          className="max-h-[90%] w-full max-w-160 self-center rounded-t-panel bg-white"
           style={{ paddingBottom: Math.max(bottom, 32) }}
         >
           {handle && (
@@ -244,9 +244,9 @@ export function Sheet({
               accessibilityRole="button"
               accessibilityLabel="Dismiss"
               onPress={onClose}
-              className="h-[33px] items-center justify-center"
+              className="h-8.25 items-center justify-center"
             >
-              <View className="h-1.5 w-[38px] rounded-full bg-black/10" />
+              <View className="h-1.5 w-9.5 rounded-full bg-black/10" />
             </Pressable>
           )}
           {children}

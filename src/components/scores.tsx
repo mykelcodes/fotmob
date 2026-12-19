@@ -14,7 +14,7 @@ const scores = [
 
 function Rating() {
   return (
-    <View className="flex-row items-center gap-1 rounded-full bg-ink px-1.5 py-[5px]">
+    <View className="flex-row items-center gap-1 rounded-full bg-ink px-1.5 py-1.25">
       <Text className="text-xs font-medium text-white">8.8</Text>
       <Image source={require('@/assets/icons/rating.svg')} className="size-3" />
     </View>
@@ -41,7 +41,7 @@ export function PlayerProfile({
             />
             <Image
               source={require('@/assets/icons/argentina.png')}
-              className="absolute bottom-0 right-0 size-[15px] rounded-full"
+              className="absolute bottom-0 right-0 size-gutter rounded-full"
             />
           </View>
           <Text className="text-base font-medium text-ink">{name}</Text>
@@ -99,7 +99,7 @@ export function Scores({ onPlayer }: { onPlayer: (name: string) => void }) {
     <View className="gap-6">
       <Pressable
         onPress={() => onPlayer('Julián Álvarez')}
-        className="h-[84px] flex-row items-center gap-7 rounded-[20px] bg-surface pl-6 pr-4"
+        className="h-21 flex-row items-center gap-7 rounded-[20px] bg-surface pl-6 pr-4"
       >
         <Image source={require('@/assets/players/alvarez.png')} className="size-10 rounded-full" />
         <View className="flex-1 gap-1">
@@ -117,7 +117,7 @@ export function Scores({ onPlayer }: { onPlayer: (name: string) => void }) {
               {label}
             </Text>
           ))}
-          <View className="w-[30px]" />
+          <View className="w-7.5" />
         </View>
         {scores.map(([name, role, score, cost, color]) => (
           <Pressable
@@ -136,7 +136,7 @@ export function Scores({ onPlayer }: { onPlayer: (name: string) => void }) {
               </Text>
             ))}
             <Text
-              className={`size-[30px] rounded-full text-center text-xs font-semibold leading-[30px] text-ink ${color}`}
+              className={`size-7.5 rounded-full text-center text-xs font-semibold leading-7.5 text-ink ${color}`}
             >
               {role[0]}
             </Text>

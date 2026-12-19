@@ -32,7 +32,7 @@ function Standings() {
             onPress={() => router.push(i === 0 ? '/account' : '/team?name=Bayern')}
             className="h-14 flex-row items-center gap-2 rounded-card bg-surface px-gutter active:opacity-70"
           >
-            <Text className="w-[18px] text-xs font-semibold text-ink">{i + 1}</Text>
+            <Text className="w-4.5 text-xs font-semibold text-ink">{i + 1}</Text>
             <Image source={crests.Bayern} className="size-10" />
             <View className="flex-1">
               <Text className="text-base font-medium leading-5 text-ink" numberOfLines={1}>

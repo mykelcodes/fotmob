@@ -8,7 +8,7 @@ export function CompetitionFilters() {
   const [group, setGroup] = useState(0);
   const [period, setPeriod] = useState(1);
   return (
-    <View className="mb-6 gap-[19px]">
+    <View className="mb-6 gap-4.75">
       <Options
         plain
         index={group}

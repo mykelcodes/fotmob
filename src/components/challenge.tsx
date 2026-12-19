@@ -3,7 +3,7 @@ import { Text, View } from 'react-native';
 
 import { competitions } from '@/data/football';
 import { useSession } from '@/data/session';
-import { Image, Button, Sheet } from './ui';
+import { Button, Image, Sheet } from './ui';
 
 export function Challenge({ friend, close }: { friend: string; close: () => void }) {
   const { update } = useSession();
@@ -16,10 +16,10 @@ export function Challenge({ friend, close }: { friend: string; close: () => void
     <Sheet onClose={close}>
       <View className="items-center px-6 pt-8">
         <Image source={require('@/assets/icons/friendly.svg')} className="size-10" />
-        <Text className="mt-8 text-center text-[32px] font-medium leading-[38px] text-ink">
+        <Text className="mt-8 text-center text-[32px] font-medium leading-9.5 text-ink">
           Friendly match
         </Text>
-        <Text className="mt-2 text-center text-base web:text-[15.5px] leading-[18px] tracking-[-0.5px] text-ink/70">
+        <Text className="mt-2 text-center text-base web:text-[15.5px] leading-4.5 tracking-[-0.5px] text-ink/70">
           You challenge a player to a match, select the type of match, and wait for the player to
           respond
         </Text>

@@ -13,7 +13,7 @@ export default function RootLayout() {
     <SafeAreaListener onChange={({ insets }) => Uniwind.updateInsets(insets)}>
       <SessionProvider>
         <StatusBar style="dark" />
-        <View className="flex-1 web:w-full web:max-w-[640px] web:self-center">
+        <View className="flex-1 web:w-full web:max-w-160 web:self-center">
           <Stack screenOptions={{ headerShown: false }} />
         </View>
       </SessionProvider>

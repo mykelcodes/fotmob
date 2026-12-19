@@ -14,7 +14,7 @@ export default function Games() {
           <View key={group} className="gap-2">
             <View className="flex-row items-center justify-between pb-1">
               <View className="gap-2">
-                <Text className="text-xl font-medium leading-[30px] text-ink">W1 D3</Text>
+                <Text className="text-xl font-medium leading-7.5 text-ink">W1 D3</Text>
                 <Text className="text-base text-muted">07 August 2023</Text>
               </View>
               <Ranking />
@@ -28,7 +28,7 @@ export default function Games() {
               <Pressable
                 key={i}
                 onPress={() => openMatch()}
-                className="h-[104px] justify-center rounded-card bg-surface active:opacity-70"
+                className="h-26 justify-center rounded-card bg-surface active:opacity-70"
               >
                 <Fixture />
               </Pressable>

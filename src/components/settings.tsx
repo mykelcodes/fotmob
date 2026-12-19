@@ -26,7 +26,7 @@ export function Setting({
     >
       {icon}
       <View className="flex-1 gap-1">
-        <Text className="text-lg font-medium leading-[22px] text-ink">{title}</Text>
+        <Text className="text-lg font-medium leading-5.5 text-ink">{title}</Text>
         <Text className="text-sm tracking-[-0.42px] leading-5 text-muted">{description}</Text>
       </View>
       {value === undefined ? (
@@ -40,7 +40,7 @@ export function Setting({
                 ? require('@/assets/icons/notifications-off.svg')
                 : require('@/assets/icons/toggle-off.svg')
           }
-          className="h-[30px] w-12"
+          className="h-7.5 w-12"
         />
       )}
     </Pressable>

@@ -1,15 +1,15 @@
-import { Text, View, Image as NativeImage } from 'react-native';
+import { Image as NativeImage, Text, View } from 'react-native';
 
 import { Image } from './ui';
 
 export function Brand({ light = false }: { light?: boolean }) {
   return (
-    <View className="items-center gap-[10px]">
+    <View className="items-center gap-2.5">
       <Image
         source={
           light ? require('@/assets/intro/logo-white.svg') : require('@/assets/icons/logo.svg')
         }
-        className="h-[33px] w-[198px]"
+        className="h-8.25 w-49.5"
         contentFit="contain"
       />
       <Text

@@ -2,12 +2,12 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 
-import { shareMessage } from '@/components/share';
 import { Challenge } from '@/components/challenge';
 import { Ranking } from '@/components/dashboard';
 import { Fixture, MatchSummary, openMatch } from '@/components/fixture';
 import { Roster } from '@/components/players';
 import { PlayerProfile } from '@/components/scores';
+import { shareMessage } from '@/components/share';
 import { Statistics } from '@/components/statistics';
 import { Button, Image, Options, PageHeader, Sheet } from '@/components/ui';
 import { crests } from '@/data/football';
@@ -31,7 +31,7 @@ function Totals() {
       {totals.map(([title, number]) => (
         <View
           key={title}
-          className="h-[92px] w-[48.8%] items-center justify-center gap-2 rounded-card bg-surface"
+          className="h-23 w-[48.8%] items-center justify-center gap-2 rounded-card bg-surface"
         >
           <Text className="text-xs font-medium text-muted">{title}</Text>
           <Text className="text-[28px] font-semibold leading-8 text-ink">{number}</Text>
@@ -72,7 +72,7 @@ export default function Team() {
         }
       />
       <View
-        className={`flex-1 px-gutter pb-safe-offset-4 ${friend ? 'mt-6' : 'mt-[33px] rounded-t-panel bg-white'}`}
+        className={`flex-1 px-gutter pb-safe-offset-4 ${friend ? 'mt-6' : 'mt-8.25 rounded-t-panel bg-white'}`}
       >
         <View className={`items-center rounded-panel bg-white ${friend ? 'pb-8 pt-8' : 'pt-6'}`}>
           {friend && (
@@ -113,7 +113,7 @@ export default function Team() {
           <Button
             tone="green"
             size="medium"
-            className="mt-2 w-[150px]"
+            className="mt-2 w-37.5"
             onPress={() => (friend ? setModal('challenge') : router.push('/draft'))}
           >
             Play a match

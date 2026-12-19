@@ -47,7 +47,7 @@ const formation = [
 
 export function Lineup({ onPlayer }: { onPlayer: (name: string) => void }) {
   return (
-    <View className="aspect-[360/534] w-full overflow-hidden rounded-[20px] bg-surface">
+    <View className="aspect-360/534 w-full overflow-hidden rounded-[20px] bg-surface">
       <Image
         source={require('@/assets/icons/field.svg')}
         className="absolute bottom-0 h-[71%] w-full"

@@ -22,9 +22,7 @@ export default function ProfileEdit() {
   return (
     <FormPage title="Profile Edit" save={save} error={!team.trim() ? 'Enter a team name.' : ''}>
       <View className="flex-row items-center gap-1 phone:gap-4 rounded-panel bg-white px-gutter py-4">
-        {badge && (
-          <Image source={badge} className="size-12 phone:size-[70px]" contentFit="contain" />
-        )}
+        {badge && <Image source={badge} className="size-12 phone:size-17.5" contentFit="contain" />}
         <Button size="medium" tone="light" onPress={() => setChoosing(true)}>
           Change Photo
         </Button>

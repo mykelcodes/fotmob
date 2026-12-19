@@ -4,14 +4,14 @@ import { Modal, Pressable, Text, View } from 'react-native';
 
 import { Dashboard } from '@/components/dashboard';
 import { Fixture, openMatch } from '@/components/fixture';
-import { Image, Button, Sheet } from '@/components/ui';
+import { Button, Image, Sheet } from '@/components/ui';
 import { competitions, fixtures, friends } from '@/data/football';
 import { useSession } from '@/data/session';
 
 function Entry({ price }: { price: number }) {
   return (
     <View className="flex-row items-center">
-      <Image source={require('@/assets/icons/entry-fee.svg')} className="size-[22px]" />
+      <Image source={require('@/assets/icons/entry-fee.svg')} className="size-5.5" />
       <Text className="text-sm font-semibold text-white">{price}</Text>
     </View>
   );
@@ -26,7 +26,7 @@ function FixturesCard({ index, join }: { index: number; join: () => void }) {
           <Text
             numberOfLines={1}
             adjustsFontSizeToFit
-            className="text-xl font-medium leading-[30px] text-ink"
+            className="text-xl font-medium leading-7.5 text-ink"
           >
             {competitions[index]}
           </Text>
@@ -43,7 +43,7 @@ function FixturesCard({ index, join }: { index: number; join: () => void }) {
         <Pressable
           key={home}
           onPress={() => openMatch(i)}
-          className="h-[88px] justify-center active:bg-black/5"
+          className="h-22 justify-center active:bg-black/5"
         >
           <Fixture index={i} wide />
           <Image
@@ -70,20 +70,20 @@ function Reward({ collect }: { collect: () => void }) {
   return (
     <Modal transparent animationType="fade" onRequestClose={collect}>
       <View className="flex-1 justify-center bg-muted/80 px-gutter">
-        <View className="h-[285px] w-full max-w-[480px] items-center self-center rounded-card bg-white shadow-lg">
-          <View className="-mt-[41px] size-[88px] rounded-full bg-white">
-            <Image source={require('@/assets/icons/reward.svg')} className="size-[88px]" />
+        <View className="h-71.25 w-full max-w-120 items-center self-center rounded-card bg-white shadow-lg">
+          <View className="-mt-10.25 size-22 rounded-full bg-white">
+            <Image source={require('@/assets/icons/reward.svg')} className="size-22" />
           </View>
-          <Text className="mt-5 text-[32px] font-medium leading-[38px] text-ink">You won $3</Text>
+          <Text className="mt-5 text-[32px] font-medium leading-9.5 text-ink">You won $3</Text>
           <Text className="mt-4 text-base text-ink/70">You earned 15 energies!</Text>
-          <Button className="mt-5 w-[158px]" onPress={collect}>
+          <Button className="mt-5 w-39.5" onPress={collect}>
             Collect
           </Button>
         </View>
         <View pointerEvents="none" className="absolute inset-0 overflow-hidden">
           <Image
             source={require('@/assets/icons/confetti.png')}
-            className="absolute -left-[147.95%] top-[0.78%] h-full w-[395.9%]"
+            className="absolute left-[-147.95%] top-[0.78%] h-full w-[395.9%]"
             contentFit="fill"
           />
         </View>
@@ -108,7 +108,7 @@ export default function Home() {
         friend && (
           <View className="gap-4 rounded-card bg-white px-5 py-5 shadow-lg">
             <View className="flex-row items-center gap-4">
-              <Image source={friend.photo} className="size-[50px] rounded-card" />
+              <Image source={friend.photo} className="size-12.5 rounded-card" />
               <View>
                 <Text className="text-lg font-semibold text-ink">{friend.name}</Text>
                 <Text className="text-base leading-5 text-ink">Challenges to a match</Text>
@@ -127,7 +127,7 @@ export default function Home() {
         )
       }
     >
-      <View className="gap-[22px]">
+      <View className="gap-5.5">
         {competitions.map((item, i) => (
           <FixturesCard
             key={item}
@@ -143,10 +143,10 @@ export default function Home() {
         <Sheet onClose={() => setJoining(false)}>
           <View className="items-center px-6 pt-8">
             <Image source={require('@/assets/icons/football.svg')} className="size-10" />
-            <Text className="mt-8 text-[32px] font-medium leading-[38px] text-ink">
+            <Text className="mt-8 text-[32px] font-medium leading-9.5 text-ink">
               {competitions[session.competition]}
             </Text>
-            <Text className="mt-2 text-base leading-[18px] text-ink/70">
+            <Text className="mt-2 text-base leading-4.5 text-ink/70">
               {daily ? '07 August' : 'August 2023 - W1'}
             </Text>
             <View className="mt-6 w-full flex-row gap-4">

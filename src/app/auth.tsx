@@ -34,10 +34,10 @@ export default function Auth() {
       <StatusBar style="dark" />
       <ScrollView
         keyboardShouldPersistTaps="handled"
-        contentContainerClassName="grow px-gutter pb-12 pt-[130px]"
+        contentContainerClassName="grow px-gutter pb-12 pt-32.5"
       >
         <Brand />
-        <View className="mt-[66px] gap-8">
+        <View className="mt-16.5 gap-8">
           <Options items={['Sign In', 'Sign Up']} index={tab} onSelect={setTab} />
           <View className="gap-3">
             {tab === 0 ? (
@@ -68,11 +68,11 @@ export default function Auth() {
         </Button>
         <View className="grow justify-end gap-6 pt-10">
           <View className="flex-row items-center justify-center gap-3">
-            <Image source={require('@/assets/icons/divider-left.svg')} className="h-px w-[90px]" />
+            <Image source={require('@/assets/icons/divider-left.svg')} className="h-px w-22.5" />
             <Text className="text-sm text-muted">or connect with</Text>
-            <Image source={require('@/assets/icons/divider-right.svg')} className="h-px w-[90px]" />
+            <Image source={require('@/assets/icons/divider-right.svg')} className="h-px w-22.5" />
           </View>
-          <View className="flex-row justify-center gap-[35px]">
+          <View className="flex-row justify-center gap-8.75">
             {providers.map(([label, image]) => (
               <Pressable
                 accessibilityLabel={`Continue with ${label}`}

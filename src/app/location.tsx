@@ -47,7 +47,7 @@ export default function Location() {
           <Pressable
             key={name}
             onPress={() => setActive(i)}
-            className="h-[60px] flex-row items-center justify-between rounded-card bg-surface px-4"
+            className="h-15 flex-row items-center justify-between rounded-card bg-surface px-4"
           >
             <View>
               <Text className="text-sm text-ink/45">{name}</Text>

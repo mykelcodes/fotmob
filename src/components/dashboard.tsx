@@ -44,7 +44,7 @@ export function Dashboard({
           paddingBottom: Math.max(bottom, 42) + (overlay ? 254 : 80),
         }}
       >
-        <View className="mb-[22px] flex-row items-center justify-between">
+        <View className="mb-5.5 flex-row items-center justify-between">
           <View className="flex-1 gap-2">
             <Text className="text-[28px] font-medium leading-8 text-ink" numberOfLines={1}>
               {session.name}
@@ -71,7 +71,7 @@ export function Dashboard({
             accessibilityLabel="My account"
           >
             <Image
-              className="size-[70px] rounded-card"
+              className="size-17.5 rounded-card"
               source={require('@/assets/people/jerome.jpg')}
             />
           </Pressable>
